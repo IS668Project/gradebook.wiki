@@ -52,8 +52,8 @@ You are required to submit the following to Blackboard.
 <ol>
 <li>A link to your team github account</li>
 <li>A link to your pythonanywhere project</li>
-<li>A 3 to 5 page write up describing the overall structure of your project, team member contributions and responsibilities, testing methodology, and any other design detail you think is relevant. Please include the database structure you chose (it is assumed that it will be a simple structure). As you proceed with the project, you will have many questions that are not addressed by the requirements and capabilities specified above - as is almost always the case in development projects. It is left to you to make these decisions. Please specify the decisions you made in your write up.</li>
-<li>The project is worth 20% of your grade. Both team members shall receive the same grade</li>
-<li>The project is due by 11:59 PM EST, May 22nd.</li></ol>
+<li>A 3 to 5 page write up describing the overall structure of your project, team member contributions and responsibilities, testing methodology, and any other design detail you think is relevant. Please include the database structure you chose (it is assumed that it will be a simple structure). As you proceed with the project, you will have many questions that are not addressed by the requirements and capabilities specified above - as is almost always the case in development projects. It is left to you to make these decisions. Please specify the decisions you made in your write up.</li></ol>
+<ul><li>The project is worth 20% of your grade. Both team members shall receive the same grade</li>
+<li>The project is due by 11:59 PM EST, May 22nd.</li></ul>
 Good luck and have fun!
 
