@@ -20,3 +20,8 @@ When code is ready to deploy on PA team members will log into the PA account and
 
 It will look something like this:<br>
 ![](https://github.com/IS668Project/gradebook/blob/master/documentationImages/PA_git_pull_ex.png)
+
+<br>The last step is to restart the webapp so that the code changes are applied within our Flask App.<br><br>
+Navigate to the 'Web' section on PA, select the applicable web app if needed (IS668ProjectGradeBook). Click on the green reload button.<br><br>
+![](https://github.com/IS668Project/gradebook/blob/master/documentationImages/PA_Restart_Flask_App.png)
+<br><br>Open up our [home page](https://is668projectgradebook.pythonanywhere.com/) to see changes in the browser.<br>
