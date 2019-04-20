@@ -40,4 +40,6 @@ To load our DB code and start a flask app in a notebook use the following:<br>
 Example of how to query:<br>
 `db.session.query(users).options(db.defer('user_password')).all()`<br>
 <br>Example of how to print the actual query:<br>
-`print(str(db.session.query(users).options(db.defer('user_password'))))`
+`print(str(db.session.query(users).options(db.defer('user_password'))))`<br>
+<br>Example how to query with joins:<br>
+`query = (class_rosters.query.join(students).join(term_classes).join(classes).add_columns(students.first_name, students.last_name, classes.class_name))`<br>
