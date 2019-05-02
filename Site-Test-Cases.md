@@ -27,5 +27,6 @@ Perform the tests outlined above for the following:<br>
 # Entity Relationship Tests
 <ol>
     <li>Add student to class roster, verify that assignments are automatically populated in gradebook (default will be zero.</li>
-    <li>Remove a student from class roster, verify in gradebook that student is gone. Re-add student to class roster, verify in gradebook that student is back in with assignments created (defaulting to 0)<li>
+    <li>Remove a student from class roster, verify in gradebook that student is gone. Re-add student to class roster, verify in gradebook that student is back in with assignments created (defaulting to 0)</li>
     <li>Add and remove assignments, confirm in that expected functionality exists in gradebook</li>
+</ol>
